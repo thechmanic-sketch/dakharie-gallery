@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" class="pg">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Dakharie Scenes</title>
+<meta name="description" content="An index of Dakharie Scenes work: weddings, matric balls, graduations, portraits, events and food.">
+<meta name="theme-color" content="#F8F4EE">
+<link rel="icon" type="image/png" href="brand/mark-dark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.toggle('rm', matchMedia('(prefers-reduced-motion: reduce)').matches && localStorage.getItem('ds-motion') !== 'on');if(sessionStorage.getItem('dsTr')){document.documentElement.classList.add('tr-in');sessionStorage.removeItem('dsTr')}</script>
+<link rel="stylesheet" href="kit/site.css">
+<style>
+.ix-hero{padding:170px var(--pad) 60px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end}
+.ix-hero h1{font:300 clamp(64px,12vw,200px)/.9 var(--serif);letter-spacing:-.045em}
+.ix-hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}.ix-hero h1 .ln>span{display:block}
+.ix-hero p{max-width:30ch;color:var(--mute)}
+.ix{list-style:none;padding:0 var(--pad);border-top:1px solid rgba(31,36,32,.18);margin:0 var(--pad);padding:0}
+.ix li{border-bottom:1px solid rgba(31,36,32,.18);overflow:hidden}
+.ix button{width:100%;display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:20px;padding:clamp(14px,2vw,26px) 0;text-align:left;position:relative}
+.ix .nm{font:300 clamp(36px,6.2vw,96px)/1.02 var(--serif);letter-spacing:-.035em;transition:translate .7s var(--ease),color .4s}
+.ix .ct{font:500 15px var(--sans);color:var(--mute)}
+.ix button:hover .nm,.ix button:focus-visible .nm{translate:clamp(14px,3vw,48px) 0;font-style:italic;color:var(--grass)}
+.ix-note{padding:22px var(--pad) 0;color:var(--mute);font-size:15px}
+/* image trail */
+.trail{position:fixed;inset:0;pointer-events:none;z-index:40}
+.trail img{position:absolute;left:0;top:0;width:clamp(160px,15vw,230px);aspect-ratio:4/5;object-fit:cover;opacity:0;will-change:transform,opacity}
+/* feature strip: three photos open like a book as you scroll */
+.spr{padding:clamp(110px,13vw,180px) var(--pad);display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:clamp(12px,2vw,26px);align-items:center}
+.spr figure{overflow:hidden;background:var(--tone)}
+.spr figure:nth-child(2){aspect-ratio:4/5}
+.spr figure:not(:nth-child(2)){aspect-ratio:3/4}
+.spr img{width:100%;height:100%;object-fit:cover}
+.spr figcaption{font:300 italic 18px var(--serif);padding-top:10px;background:var(--bg)}
+/* sideways gallery */
+.hg{position:fixed;inset:0;z-index:150;background:var(--bg);display:grid;grid-template-rows:auto 1fr auto}
+.hg-top{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:22px var(--pad)}
+.hg-top h2{font:300 clamp(34px,5vw,72px)/1 var(--serif);letter-spacing:-.03em}
+.hg-x{font:600 14px var(--sans);min-height:44px;border-bottom:1.5px solid}
+.hg-row{display:flex;gap:clamp(10px,1.4vw,20px);overflow-x:auto;padding:0 var(--pad);align-items:center;scrollbar-width:none;overscroll-behavior:contain;scroll-snap-type:x proximity}
+.hg-row::-webkit-scrollbar{display:none}
+.hg-row button{flex:none;height:min(66vh,640px);scroll-snap-align:center;background:var(--tone);overflow:hidden}
+.hg-row img{height:100%;width:auto;max-width:none}
+.hg-bot{display:flex;justify-content:space-between;align-items:center;padding:18px var(--pad) 26px;gap:20px}
+.hg-bar{flex:1;height:2px;background:rgba(31,36,32,.15);position:relative;max-width:420px}
+.hg-bar i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(0)}
+.hg-ar{display:flex;gap:10px}
+.hg-ar button{width:50px;height:50px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--ink);display:grid;place-items:center;transition:background .3s,color .3s}
+.hg-ar button:hover{background:var(--ink);color:var(--bg)}
+@media (max-width:760px){
+  .ix-hero{grid-template-columns:1fr;padding-top:130px}
+  .spr{grid-template-columns:1fr 1fr}.spr figure:nth-child(2){grid-column:span 2;order:-1}
+  .hg-row button{height:58vh}
+}
+</style>
+</head>
+<body>
+<div class="tro" aria-hidden="true"></div>
+<header class="top"><a href="index.html" aria-label="Dakharie Scenes, home"><img src="brand/logo-dark.png" alt=""></a><div class="hdr-r"><a class="hdr-cta" href="book.html">Book a shoot</a><button class="menu-btn">Menu</button></div></header>
+<main id="main">
+<section class="ix-hero">
+  <h1><span class="ln"><span>Index of</span></span><span class="ln"><span>occasions</span></span></h1>
+  <p>Choose an occasion to see the photos side by side. On a computer, move across the list for a preview.</p>
+</section>
+<ul class="ix" aria-label="Occasions"></ul>
+<p class="ix-note">Every photo here was shot by Dakharie Scenes.</p>
+<section class="spr" aria-label="Selected work">
+  <figure><img loading="lazy" src="images/22-svc-gown-03.jpg" alt="A matric ball gown on the stairs"><figcaption>Matric ball</figcaption></figure>
+  <figure><img loading="lazy" src="images/02-location-2.jpg" alt="A couple on the stairs"><figcaption>A couple on the stairs</figcaption></figure>
+  <figure><img loading="lazy" src="images/22-svc-grad-04.jpg" alt="A graduate in her gown"><figcaption>Graduation day</figcaption></figure>
+</section>
+<div class="trail" aria-hidden="true"></div>
+<div class="hg" hidden role="dialog" aria-modal="true" aria-labelledby="hg-t">
+  <div class="hg-top"><h2 id="hg-t"></h2><button class="hg-x">Back to the index</button></div>
+  <div class="hg-row" tabindex="0" aria-label="Photos, scroll sideways"></div>
+  <div class="hg-bot"><div class="hg-bar"><i></i></div><p class="hg-n" style="font:500 14px var(--sans);color:var(--mute)"></p><div class="hg-ar"><button class="hg-p" aria-label="Previous photos"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button><button class="hg-nx" aria-label="Next photos"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+</div>
+</main>
+<footer class="ft">
+  <p class="ft-big">Tell us your date.</p>
+  <a class="btn" href="book.html">Book a shoot</a>
+  <nav aria-label="Footer"><a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><a href="services.html">Services</a><a href="about.html">About</a><a href="book.html">Book a shoot</a><a href="https://wa.me/27670713717">067 071 3717</a><a href="https://instagram.com/dakhariescenes">Instagram</a></nav>
+  <img class="ft-lg" src="brand/logo-tagline-dark.png" alt="Dakharie Scenes. Memories transcend.">
+</footer>
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="kit/data.js?v=12"></script>
+<script src="kit/site.js?v=2"></script>
+<script>
+(() => {
+  const { CATS, I, rm, open } = DS, G = gsap, $ = s => document.querySelector(s);
+  const ix = $('.ix');
+  ix.innerHTML = CATS.map(([k, l, ns], i) => `<li><button data-i="${i}"><span class="nm">${l}</span><span class="ct">${ns.length} photos</span></button></li>`).join('');
+  /* sideways gallery */
+  const hg = $('.hg'), row = $('.hg-row'), bar = $('.hg-bar i'); let last = null, items = [];
+  function openHG(i) {
+    const [k, l, ns] = CATS[i]; last = document.activeElement; items = ns.map(n => ({ src: I(n), l }));
+    $('#hg-t').textContent = l; $('.hg-n').textContent = `${ns.length} photos`;
+    row.innerHTML = ns.map((n, j) => `<button aria-label="Open photo ${j + 1} of ${ns.length}"><img src="${I(n)}" alt=""></button>`).join('');
+    [...row.children].forEach((b, j) => b.onclick = () => open(items, j));
+    row.scrollLeft = 0; hg.hidden = false; window.__lenis && window.__lenis.stop(); $('.hg-x').focus(); sync();
+    if (!rm) {
+      G.fromTo(hg, { clipPath: 'inset(100% 0 0 0)' }, { clipPath: 'inset(0% 0 0 0)', duration: .9, ease: 'expo.inOut' });
+      G.fromTo(row.children, { x: 120, opacity: 0 }, { x: 0, opacity: 1, duration: 1.1, ease: 'expo.out', stagger: .06, delay: .45 });
+      G.fromTo('.hg-top h2', { yPercent: 100, opacity: 0 }, { yPercent: 0, opacity: 1, duration: .9, ease: 'expo.out', delay: .4 });
+    }
+  }
+  function closeHG() {
+    const done = () => { hg.hidden = true; window.__lenis && window.__lenis.start(); last && last.focus(); };
+    if (rm) return done();
+    G.to(hg, { clipPath: 'inset(0 0 100% 0)', duration: .7, ease: 'expo.inOut', onComplete: done });
+  }
+  const sync = () => { const m = row.scrollWidth - row.clientWidth; G.set(bar, { scaleX: m > 0 ? row.scrollLeft / m : 1 }); };
+  row.addEventListener('scroll', sync, { passive: true });
+  /* mouse wheel scrolls the row sideways */
+  row.addEventListener('wheel', e => { if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { e.preventDefault(); row.scrollBy({ left: e.deltaY * 1.4, behavior: 'auto' }); } }, { passive: false });
+  const step = d => row.scrollBy({ left: d * row.clientWidth * .7, behavior: rm ? 'auto' : 'smooth' });
+  $('.hg-p').onclick = () => step(-1); $('.hg-nx').onclick = () => step(1); $('.hg-x').onclick = closeHG;
+  addEventListener('keydown', e => { if (hg.hidden || document.querySelector('.ds-lb.on')) return; if (e.key === 'Escape') closeHG(); if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+  ix.addEventListener('click', e => { const b = e.target.closest('button'); b && openHG(+b.dataset.i); });
+  if (rm) return;
+  /* entrance */
+  G.from('.ix-hero h1 .ln>span', { yPercent: 105, duration: 1.3, ease: 'expo.out', stagger: .12, delay: .1 });
+  G.from('.ix-hero p', { opacity: 0, duration: 1, delay: .7 });
+  G.from('.ix li .nm', { yPercent: 105, duration: 1.1, ease: 'expo.out', stagger: .06, scrollTrigger: { trigger: '.ix', start: 'top 85%' } });
+  /* book-spread: side photos swing out from behind the middle one */
+  const f = G.utils.toArray('.spr figure');
+  G.matchMedia().add('(min-width:761px)', () => {
+    G.timeline({ scrollTrigger: { trigger: '.spr', start: 'top 85%', end: 'center 55%', scrub: 1 } })
+      .from(f[0], { xPercent: 100, rotateY: 40, opacity: .2, transformPerspective: 900, transformOrigin: 'right center' }, 0)
+      .from(f[2], { xPercent: -100, rotateY: -40, opacity: .2, transformPerspective: 900, transformOrigin: 'left center' }, 0)
+      .from(f[1].querySelector('img'), { scale: 1.25 }, 0);
+  });
+  /* image trail behind the cursor, desktop only */
+  if (!matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  const tr = $('.trail'), pool = [];
+  for (let i = 0; i < 9; i++) { const im = document.createElement('img'); im.alt = ''; tr.appendChild(im); pool.push(im); }
+  let k = 0, lx = 0, ly = 0, cat = null, ci = 0;
+  ix.addEventListener('pointermove', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const i = +b.dataset.i; if (i !== cat) { cat = i; ci = 0; }
+    if (Math.hypot(e.clientX - lx, e.clientY - ly) < 90) return; lx = e.clientX; ly = e.clientY;
+    const ns = CATS[i][2], im = pool[k++ % pool.length]; im.src = I(ns[ci++ % ns.length]);
+    const w = im.offsetWidth || 200, h = w * 1.25;
+    G.killTweensOf(im);
+    G.set(im, { x: e.clientX - w / 2, y: e.clientY - h / 2, zIndex: k, opacity: 1, scale: .6, rotate: G.utils.random(-8, 8) });
+    G.to(im, { scale: 1, duration: .6, ease: 'expo.out' });
+    G.to(im, { opacity: 0, scale: .85, y: '+=40', duration: .8, delay: .55, ease: 'power2.in' });
+  });
+})();
+</script>
+<script>addEventListener("scroll",()=>document.documentElement.classList.toggle("scrolled",scrollY>40),{passive:true});</script>
+</body>
+</html>

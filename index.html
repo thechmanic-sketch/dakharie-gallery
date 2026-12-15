@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" href="brand/mark-dark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.toggle('rm', matchMedia('(prefers-reduced-motion: reduce)').matches && localStorage.getItem('ds-motion') !== 'on');</script>
+<script>document.documentElement.classList.toggle('rm', matchMedia('(prefers-reduced-motion: reduce)').matches && localStorage.getItem('ds-motion') !== 'on');if(sessionStorage.getItem('dsTr')){document.documentElement.classList.add('tr-in');sessionStorage.removeItem('dsTr')}</script>
 <style>
 :root{--bg:#F8F4EE;--ink:#1F2420;--grass:#4F6B52;--blush:#EBC9BE;--mute:#7B7A72;--sage2:#DCE3D6;--serif:'Fraunces',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--pad:clamp(18px,3.4vw,48px);--ease:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -253,9 +253,13 @@ html.has-cur :is(input,textarea,select){cursor:auto!important}
 .bk-f button{justify-self:start;border:0;cursor:pointer;min-height:48px}
 @media (max-width:760px){.bk-f{grid-template-columns:1fr}}
 
+/* solid colour in place of gradients */
+.season{background:#4F6B52!important}
 </style>
+<link rel="stylesheet" href="kit/nav.css">
 </head>
 <body>
+<div class="tro" aria-hidden="true"></div>
 <div id="intro" aria-hidden="true"><p>Dakharie Scenes</p><small>Memories transcend</small></div>
 <script>(()=>{const el=document.getElementById('intro');
 if(document.documentElement.classList.contains('rm')||sessionStorage.getItem('ds-intro-a2')){el.remove();return}
@@ -266,7 +270,7 @@ setTimeout(()=>{done();el.classList.add("up");setTimeout(()=>el.remove(),850)},1
 Promise.race([document.fonts?document.fonts.ready:Promise.resolve(),new Promise(r=>setTimeout(r,400))]).then(go);})();</script>
 <section class="hero">
   <div class="side">
-    <header><img src="brand/logo-dark.png" alt="Dakharie Scenes"><a class="wa" href="https://wa.me/27670713717">Book on WhatsApp</a></header>
+    <header><img src="brand/logo-dark.png" alt="Dakharie Scenes"><div class="hdr-r"><a class="wa" href="book.html">Book a shoot</a><button class="menu-btn">Menu</button></div></header>
     <h1><span class="ln"><span>Memories</span></span><span class="ln"><span>transcend.</span></span></h1>
     <ul class="occ" id="occ" aria-label="Choose an occasion">
       <li><button aria-pressed="true">Weddings<small>from R13 850</small><i class="bar"></i></button></li>
@@ -391,7 +395,7 @@ Promise.race([document.fonts?document.fonts.ready:Promise.resolve(),new Promise(
 (() => {
   const rm = document.documentElement.classList.contains('rm'), $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) { const b = document.createElement('button'); b.className = 'motion'; b.textContent = rm ? 'Turn on motion' : 'Turn off motion'; b.onclick = () => { localStorage.setItem('ds-motion', rm ? 'on' : 'off'); location.reload(); }; document.body.appendChild(b); }
-  const lenis = !rm && window.Lenis ? new Lenis({ lerp: .09 }) : null;
+  const lenis = !rm && window.Lenis ? new Lenis({ lerp: .09 }) : null; window.__lenis = lenis;
   (window.__intro || Promise.resolve()).then(() => requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add('go'))));
 
   /* occasion list drives the curtain-wipe photo; progress bar under the active one */
@@ -485,5 +489,7 @@ const show=()=>{const s=SERVICES[sel.value];out.textContent=`${s.name}: ${/^from
 f.onsubmit=e=>{e.preventDefault();const s=SERVICES[sel.value],d=f.d.value,v=f.v.value.trim(),n=f.n.value.trim();
 const msg=`Hi Dakharie Scenes${n?', this is '+n:''}. I'd like to book: ${s.name} (${s.price})${d?', on '+new Date(d+'T12:00').toLocaleDateString('en-ZA',{day:'numeric',month:'long',year:'numeric'}):''}${v?', at '+v:''}. Is the date available?`;
 window.open(wa(msg),'_blank','noopener')};})();</script>
+<script>window.__ownLenis = true;</script>
+<script src="kit/site.js?v=2"></script>
 </body>
 </html>

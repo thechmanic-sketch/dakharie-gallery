@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" class="pg">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a shoot | Dakharie Scenes</title>
+<meta name="description" content="Choose a package and a date with Dakharie Scenes. Your message to us writes itself as you go.">
+<meta name="theme-color" content="#F8F4EE">
+<link rel="icon" type="image/png" href="brand/mark-dark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.toggle('rm', matchMedia('(prefers-reduced-motion: reduce)').matches && localStorage.getItem('ds-motion') !== 'on');if(sessionStorage.getItem('dsTr')){document.documentElement.classList.add('tr-in');sessionStorage.removeItem('dsTr')}</script>
+<link rel="stylesheet" href="kit/site.css">
+<style>
+.bk-hero{padding:160px var(--pad) 50px}
+.bk-hero h1{font:300 clamp(56px,9vw,150px)/.92 var(--serif);letter-spacing:-.045em}
+.bk-hero h1 .ln{display:block;overflow:hidden;padding-bottom:.05em}.bk-hero h1 .ln>span{display:block}
+.bk-hero p{color:var(--mute);max-width:48ch;margin-top:22px}
+.bk{display:grid;grid-template-columns:minmax(0,7fr) minmax(300px,4fr);gap:clamp(30px,5vw,80px);padding:0 var(--pad) clamp(90px,10vw,140px);align-items:start}
+.part{border-top:1.5px solid var(--ink);padding:22px 0 54px}
+.part>h2{font:400 clamp(26px,2.6vw,36px)/1.1 var(--serif);letter-spacing:-.02em;margin-bottom:6px}
+.part>p.h{color:var(--mute);font-size:15px;margin-bottom:22px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;font:600 14px var(--sans);box-shadow:inset 0 0 0 1.5px rgba(31,36,32,.3);transition:background .3s,color .3s,box-shadow .3s}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg);box-shadow:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.card{position:relative;cursor:pointer;display:block}
+.card input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:var(--tone)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.card:hover img{transform:scale(1.05)}
+.card .tx{padding:12px 14px 14px;background:#fff;transition:background .35s,color .35s}
+.card b{display:block;font:400 19px/1.2 var(--serif)}
+.card span{font:500 14px var(--sans);color:var(--mute);transition:color .35s}
+.card input:checked~.tx{background:var(--grass);color:#fff}
+.card input:checked~.tx span{color:#E4EBDF}
+.card input:focus-visible~.tx{outline:2px solid var(--grass);outline-offset:2px}
+.card .tick{position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:50%;background:var(--grass);color:#fff;display:grid;place-items:center;transform:scale(0);transition:transform .45s var(--ease)}
+.card input:checked~.tick{transform:scale(1)}
+/* calendar */
+.cal{max-width:520px}
+.cal-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.cal-h b{font:400 26px var(--serif)}
+.cal-h div{display:flex;gap:8px}
+.cal-h button{width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 1.5px rgba(31,36,32,.3);display:grid;place-items:center}
+.cal-h button:disabled{opacity:.3;cursor:default}
+.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.cal-g .dw{font:600 12px var(--sans);color:var(--mute);padding:6px 0}
+.cal-g button{aspect-ratio:1;min-height:40px;border-radius:50%;font:500 15px var(--sans);transition:background .25s,color .25s}
+.cal-g button:hover:not(:disabled){background:var(--sage2)}
+.cal-g button:disabled{color:#BDB8AE;cursor:default}
+.cal-g button[aria-pressed="true"]{background:var(--grass);color:#fff}
+.cal-g button.td{box-shadow:inset 0 0 0 1.5px var(--blush)}
+.fld{display:block;margin-bottom:18px;max-width:560px}
+.fld span{display:block;font:600 14px var(--sans);margin-bottom:6px}
+.fld input,.fld textarea{width:100%;min-height:52px;border:0;border-bottom:1.5px solid rgba(31,36,32,.35);background:transparent;padding:10px 2px;font:400 20px var(--serif);color:var(--ink);transition:border-color .3s}
+.fld textarea{min-height:90px;resize:vertical;font-size:18px}
+.fld input:focus,.fld textarea:focus{outline:0;border-color:var(--grass)}
+.fld input[aria-invalid="true"]{border-color:#B4574B}
+.err{color:#9C4337;font:600 14px var(--sans);min-height:22px}
+/* the letter */
+.lt{position:sticky;top:100px;background:#fff;padding:32px 30px 28px;box-shadow:0 1px 0 rgba(31,36,32,.08),0 24px 50px -24px rgba(31,36,32,.25)}
+.lt small{font:600 13px var(--sans);color:var(--grass)}
+.lt-body{font:300 21px/1.6 var(--serif);margin:14px 0 24px;min-height:220px}
+.lt-body .bl{border-bottom:1.5px solid var(--blush);color:#A69F92;font-style:italic}
+.lt-body .fx{color:var(--ink);font-style:normal;font-weight:400}
+.lt .btn{width:100%;justify-content:center}
+.lt-n{color:var(--mute);font-size:14px;margin-top:14px}
+@media (max-width:920px){
+  .bk{grid-template-columns:1fr}
+  .lt{position:relative;top:auto}
+  .bk-hero{padding-top:130px}
+}
+</style>
+</head>
+<body>
+<div class="tro" aria-hidden="true"></div>
+<header class="top"><a href="index.html" aria-label="Dakharie Scenes, home"><img src="brand/logo-dark.png" alt=""></a><div class="hdr-r"><a class="hdr-cta" href="book.html">Book a shoot</a><button class="menu-btn">Menu</button></div></header>
+<main id="main">
+<section class="bk-hero">
+  <h1><span class="ln"><span>Choose a day,</span></span><span class="ln"><span>we'll be there</span></span></h1>
+  <p>Pick a package and a date. The message on the right writes itself as you go, and sends to us on WhatsApp.</p>
+</section>
+<form class="bk" id="f" novalidate>
+  <div>
+    <section class="part" aria-labelledby="h1x">
+      <h2 id="h1x">The package</h2><p class="h">Prices are starting prices.</p>
+      <div class="tabs" role="group" aria-label="Kind of shoot"></div>
+      <div class="cards" role="radiogroup" aria-label="Package"></div>
+      <p class="err" id="e-p" aria-live="polite"></p>
+    </section>
+    <section class="part" aria-labelledby="h2x">
+      <h2 id="h2x">The date</h2><p class="h">Pick the day. We confirm it's free when we reply.</p>
+      <div class="cal">
+        <div class="cal-h"><b aria-live="polite"></b><div><button type="button" class="cal-p" aria-label="Previous month"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="cal-n" aria-label="Next month"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+        <div class="cal-g"></div>
+      </div>
+      <p class="err" id="e-d" aria-live="polite"></p>
+    </section>
+    <section class="part" aria-labelledby="h3x">
+      <h2 id="h3x">The details</h2><p class="h">Where it happens and who we're talking to.</p>
+      <label class="fld"><span>Venue or area</span><input id="vn" autocomplete="off"></label>
+      <label class="fld"><span>Your name</span><input id="nm" autocomplete="name"></label>
+      <label class="fld"><span>Anything else (optional)</span><textarea id="nt"></textarea></label>
+      <p class="err" id="e-x" aria-live="polite"></p>
+    </section>
+  </div>
+  <aside class="lt" aria-label="Your message">
+    <small>Your message to Dakharie Scenes</small>
+    <p class="lt-body" aria-live="polite"></p>
+    <button class="btn" type="submit">Send on WhatsApp</button>
+    <p class="lt-n">Nothing is stored on this site. WhatsApp opens with the message ready; you press send.</p>
+  </aside>
+</form>
+</main>
+<footer class="ft">
+  <p class="ft-big">Tell us your date.</p>
+  <a class="btn" href="book.html">Book a shoot</a>
+  <nav aria-label="Footer"><a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><a href="services.html">Services</a><a href="about.html">About</a><a href="book.html">Book a shoot</a><a href="https://wa.me/27670713717">067 071 3717</a><a href="https://instagram.com/dakhariescenes">Instagram</a></nav>
+  <img class="ft-lg" src="brand/logo-tagline-dark.png" alt="Dakharie Scenes. Memories transcend.">
+</footer>
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="kit/data.js?v=12"></script>
+<script src="kit/site.js?v=2"></script>
+<script>
+(() => {
+  const { SERVICES, wa, rm } = DS, G = gsap, $ = s => document.querySelector(s);
+  const T = [['Weddings', ['love']], ['Matric & graduation', ['matric', 'grad']], ['Portraits', ['portrait']], ['Events', ['events']], ['Business & aerial', ['corp', 'food']]];
+  const st = { pk: null, d: null, vn: '', nm: '', nt: '' };
+  /* package tabs and cards */
+  const tabs = $('.tabs'), cards = $('.cards');
+  tabs.innerHTML = T.map(([l], i) => `<button type="button" aria-pressed="${!i}" data-i="${i}">${l}</button>`).join('');
+  function showCards(ti, anim) {
+    const list = SERVICES.map((s, i) => ({ ...s, i })).filter(s => T[ti][1].includes(s.tag));
+    cards.innerHTML = list.map(s => `<label class="card"><input type="radio" name="pk" value="${s.i}"${st.pk === s.i ? ' checked' : ''}><div class="ph"><img loading="lazy" src="${s.a}" alt=""></div><div class="tx"><b>${s.name}</b><span>${s.price}</span></div><span class="tick" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></label>`).join('');
+    if (anim && !rm) G.from(cards.children, { opacity: 0, y: 24, duration: .7, ease: 'expo.out', stagger: .05 });
+  }
+  tabs.onclick = e => { const b = e.target.closest('button'); if (!b) return; tabs.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); showCards(+b.dataset.i, true); };
+  cards.addEventListener('change', e => { st.pk = +e.target.value; $('#e-p').textContent = ''; write('pk'); });
+  const pre = +new URLSearchParams(location.search).get('s');
+  let first = 0;
+  if (new URLSearchParams(location.search).has('s') && SERVICES[pre]) { st.pk = pre; first = T.findIndex(t => t[1].includes(SERVICES[pre].tag)); tabs.querySelectorAll('button').forEach((x, i) => x.setAttribute('aria-pressed', i === first)); }
+  showCards(first, false);
+  /* calendar */
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const min = new Date(today); min.setDate(min.getDate() + 1);
+  let view = new Date(min.getFullYear(), min.getMonth(), 1);
+  const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  function cal(dir) {
+    $('.cal-h b').textContent = view.toLocaleDateString('en-ZA', { month: 'long', year: 'numeric' });
+    $('.cal-p').disabled = view <= new Date(min.getFullYear(), min.getMonth(), 1);
+    const g = $('.cal-g'), days = new Date(view.getFullYear(), view.getMonth() + 1, 0).getDate(), off = (view.getDay() + 6) % 7;
+    let h = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'].map(d => `<span class="dw" aria-hidden="true">${d}</span>`).join('') + '<span></span>'.repeat(off);
+    for (let d = 1; d <= days; d++) { const dt = new Date(view.getFullYear(), view.getMonth(), d), k = ymd(dt); h += `<button type="button" data-d="${k}"${dt < min ? ' disabled' : ''}${+dt === +today ? ' class="td"' : ''} aria-pressed="${st.d === k}" aria-label="${dt.toLocaleDateString('en-ZA', { weekday: 'long', day: 'numeric', month: 'long' })}">${d}</button>`; }
+    g.innerHTML = h;
+    if (dir && !rm) G.from(g.querySelectorAll('button'), { opacity: 0, x: dir * 24, duration: .5, ease: 'power3.out', stagger: .008 });
+  }
+  $('.cal-p').onclick = () => { view = new Date(view.getFullYear(), view.getMonth() - 1, 1); cal(-1); };
+  $('.cal-n').onclick = () => { view = new Date(view.getFullYear(), view.getMonth() + 1, 1); cal(1); };
+  $('.cal-g').onclick = e => { const b = e.target.closest('button[data-d]'); if (!b || b.disabled) return; st.d = b.dataset.d; $('.cal-g').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); if (!rm) G.fromTo(b, { scale: .6 }, { scale: 1, duration: .5, ease: 'back.out(3)' }); $('#e-d').textContent = ''; write('d'); };
+  cal(0);
+  ['vn', 'nm', 'nt'].forEach(id => $('#' + id).addEventListener('input', e => { st[id] = e.target.value.trim(); e.target.removeAttribute('aria-invalid'); write(id); }));
+  /* the letter writes itself: new words type in where the blanks were */
+  const fmtD = k => new Date(k + 'T12:00').toLocaleDateString('en-ZA', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  const parts = () => ({
+    nm: st.nm || null, pk: st.pk != null ? `${SERVICES[st.pk].name} (${SERVICES[st.pk].price})` : null,
+    d: st.d ? fmtD(st.d) : null, vn: st.vn || null, nt: st.nt || null
+  });
+  const blank = (k, txt, ph) => txt ? `<span class="fx" data-k="${k}">${esc(txt)}</span>` : `<span class="bl">${ph}</span>`;
+  const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  function write(changed) {
+    const p = parts(), body = $('.lt-body');
+    body.innerHTML = `Hi Dakharie Scenes, this is ${blank('nm', p.nm, 'your name')}. I'd like to book ${blank('pk', p.pk, 'a package')} on ${blank('d', p.d, 'a date')}, at ${blank('vn', p.vn, 'the venue')}.${p.nt ? ' ' + blank('nt', p.nt, '') : ''} Is the date available?`;
+    const el = changed && body.querySelector(`[data-k="${changed}"]`);
+    if (el && !rm && (changed === 'pk' || changed === 'd')) {
+      const full = el.textContent; el.textContent = ''; const o = { n: 0 };
+      G.to(o, { n: full.length, duration: Math.min(1, full.length * .03), ease: 'none', onUpdate: () => el.textContent = full.slice(0, Math.round(o.n)) });
+    }
+  }
+  write();
+  $('#f').addEventListener('submit', e => {
+    e.preventDefault();
+    const bad = (el, id, m) => { $(id).textContent = m; if (el) { el.setAttribute('aria-invalid', 'true'); el.focus(); } else document.getElementById(id.slice(1)).closest('.part').scrollIntoView({ behavior: rm ? 'auto' : 'smooth', block: 'center' }); return; };
+    if (st.pk == null) return bad(null, '#e-p', 'Choose a package. If you are not sure, pick the closest one and tell us in the note.');
+    if (!st.d) return bad(null, '#e-d', 'Pick a date on the calendar.');
+    if (!st.vn) return bad($('#vn'), '#e-x', 'Add the venue or area.');
+    if (!st.nm) return bad($('#nm'), '#e-x', 'Add your name.');
+    window.open(wa($('.lt-body').textContent.replace(/\s+/g, ' ').trim()), '_blank', 'noopener');
+  });
+  if (rm) return;
+  G.from('.bk-hero h1 .ln>span', { yPercent: 105, duration: 1.3, ease: 'expo.out', stagger: .12, delay: .1 });
+  G.from('.bk-hero p', { opacity: 0, duration: 1, delay: .7 });
+  G.from('.lt', { y: 60, opacity: 0, duration: 1.2, ease: 'expo.out', delay: .5 });
+  G.utils.toArray('.part').forEach(p => G.from(p.querySelectorAll('h2, .h'), { opacity: 0, y: 18, duration: .8, ease: 'power3.out', stagger: .08, scrollTrigger: { trigger: p, start: 'top 85%' } }));
+})();
+</script>
+<script>addEventListener("scroll",()=>document.documentElement.classList.toggle("scrolled",scrollY>40),{passive:true});</script>
+</body>
+</html>
