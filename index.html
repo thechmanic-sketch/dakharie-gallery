@@ -5,10 +5,10 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dakharie Scenes | Memories transcend</title>
-<meta name="description" content="Weddings, graduations, matric balls and portraits by Dakharie Scenes, Johannesburg.">
+<meta name="description" content="Weddings, corporate and lifestyle photography and film by Dakharie Scenes, Johannesburg. Location and private shoots too.">
 <meta name="theme-color" content="#F8F4EE">
 <meta property="og:title" content="Dakharie Scenes">
-<meta property="og:description" content="Weddings, graduations, matric balls and portraits, Johannesburg.">
+<meta property="og:description" content="Weddings, corporate and lifestyle photography and film, Johannesburg.">
 <meta property="og:image" content="https://thechmanic-sketch.github.io/dakharie-gallery/images/09-weddings-4-hours-1.jpg">
 <link rel="icon" type="image/png" href="brand/mark-dark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -255,6 +255,99 @@ html.has-cur :is(input,textarea,select){cursor:auto!important}
 
 /* solid colour in place of gradients */
 .season{background:#4F6B52!important}
+/* ---------- three heroes ---------- */
+.hv[hidden]{display:none!important}
+.hh{display:flex;justify-content:space-between;align-items:center}
+.hh-lg{display:inline-flex;align-items:center;min-height:44px}
+.hh img{height:42px;width:auto}
+.hh a.wa{font-size:14px;font-weight:600;border-bottom:1.5px solid}
+.rec{display:inline-block;width:7px;height:7px;border-radius:50%;background:#D9453F;margin-right:8px;vertical-align:1px}
+.rec[hidden]{display:none}
+.stage video,.stage img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 6s ease-out}
+.stage figure.on video{transform:scale(1)}
+.occ li.x button{font-size:clamp(17px,1.35vw,21px);padding-top:9px;padding-bottom:9px}
+.occ li:not(.x)+li.x{margin-top:6px}
+.occ li:not(.x)+li.x::before{content:"Also";display:block;font:500 13px var(--sans);color:var(--mute);padding:14px 0 2px}
+
+/* hero 2 */
+.mh{position:relative;height:100svh;min-height:560px;overflow:hidden;background:#1F2420;color:#fff}
+.mh .hh{position:absolute;inset:0 0 auto;z-index:3;padding:22px var(--pad)}
+.hh-l img{filter:brightness(0) invert(1)}
+.mh .hh a.wa{color:#fff}.mh .menu-btn{color:#fff}
+.mh-m{position:absolute;inset:0}
+.mh-s{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
+.mh-s.on{opacity:1;z-index:1}
+.mh-s img,.mh-s video{width:100%;height:100%;object-fit:cover;transform:scale(1.14);transition:transform 9s linear}
+.mh-s.on img,.mh-s.on video{transform:scale(1)}
+.mh::after{content:"";position:absolute;inset:0;background:rgba(18,22,19,.42);z-index:1}
+.mh-t{position:absolute;z-index:2;left:var(--pad);right:var(--pad);bottom:clamp(110px,15svh,150px)}
+.mh-t h1{font:300 clamp(56px,9.4vw,160px)/.9 var(--serif);letter-spacing:-.035em}
+.mh-t h1 .ln{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}
+.mh-t h1 .ln>span{display:block;transform:translateY(105%);transition:transform 1.3s var(--ease)}
+.mh-t h1 .ln+.ln>span{transition-delay:.12s}
+.go .mh-t h1 .ln>span{transform:none}
+.mh-t p{font:400 clamp(15px,1.25vw,18px)/1.55 var(--sans);margin-top:18px;max-width:46ch;opacity:.92}
+.mh .todo{color:var(--ink)}
+.mh-t .todo,.mx-h .todo{display:table;margin-top:10px}
+.mh-n{position:absolute;z-index:2;left:var(--pad);right:var(--pad);bottom:clamp(22px,4svh,36px);list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(8px,1.4vw,18px)}
+.mh-n button{display:block;width:100%;text-align:left;color:#fff;font:600 13px var(--sans);opacity:.62;transition:opacity .4s;min-height:44px;padding-top:12px}
+.mh-n button[aria-pressed=true],.mh-n button:hover{opacity:1}
+.mh-n b{display:block;height:2px;background:rgba(255,255,255,.28);margin-bottom:10px;position:relative;overflow:hidden}
+.mh-n b::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(var(--p,0));transform-origin:left}
+
+/* hero 3 */
+.mx{padding:22px var(--pad) clamp(28px,4svh,44px);min-height:100svh;display:flex;flex-direction:column}
+.mx-h{display:grid;grid-template-columns:1fr minmax(0,400px);gap:30px;align-items:end;margin:clamp(22px,4svh,44px) 0 clamp(18px,3svh,28px)}
+.mx-h h1{font:300 clamp(52px,7.6vw,132px)/.92 var(--serif);letter-spacing:-.035em}
+.mx-h h1 .ln{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}
+.mx-h h1 .ln+.ln>span{transition-delay:.12s}
+.mx-h h1 .ln>span{display:block;transform:translateY(105%);transition:transform 1.3s var(--ease)}
+.go .mx-h h1 .ln>span{transform:none}
+.mx-h p{color:var(--mute);font-size:16px;line-height:1.6}
+.mx-g{flex:1;display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:1fr 1fr;gap:12px;min-height:440px}
+.tl{position:relative;overflow:hidden;background:#ECE4D8;border-radius:3px;clip-path:inset(100% 0 0 0);transition:clip-path 1.2s var(--ease)}
+.go .tl{clip-path:inset(0)}
+.go .t2{transition-delay:.08s}.go .t3{transition-delay:.16s}.go .t4{transition-delay:.24s}.go .t5{transition-delay:.32s}
+.t1{grid-column:1/6;grid-row:1/3}.t2{grid-column:6/10;grid-row:1}.t3{grid-column:10/13;grid-row:1/3}.t4{grid-column:6/8;grid-row:2}.t5{grid-column:8/10;grid-row:2}
+.tl-m img,.tl-m video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.1);transition:opacity 1.3s ease,transform 7s ease-out}
+.tl-m .on{opacity:1;transform:scale(1)}
+.tl:hover .tl-m .on{transform:scale(1.04)}
+.tl-c{position:absolute;left:12px;bottom:12px;z-index:2;background:var(--bg);color:var(--ink);font:600 13px var(--sans);padding:7px 13px;border-radius:999px;display:flex;align-items:center;flex-direction:row-reverse;gap:0}
+.tl-c .rec{margin:0 8px 0 0}
+
+/* switcher */
+.hsw{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:95;display:flex;gap:2px;padding:4px;background:var(--ink);border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.hsw button{white-space:nowrap;font:600 13px var(--sans);color:var(--bg);padding:0 14px;min-height:40px;border-radius:999px;opacity:.7;transition:background .3s,color .3s,opacity .3s}
+.hsw button:hover{opacity:1}
+.hsw button[aria-pressed=true]{background:var(--bg);color:var(--ink);opacity:1}
+.hsw button:focus-visible{outline-color:var(--bg)}
+
+@media (max-width:900px){
+  .hero{display:flex;flex-direction:column;min-height:0}
+  .side{display:contents}
+  .side .hh{order:1;padding:18px var(--pad) 0}
+  .side h1{order:2;padding:28px var(--pad) 18px}
+  .stage{order:3;height:62svh;min-height:380px}
+  .occ{order:4;margin:18px var(--pad) 34px}
+  .mx-h{grid-template-columns:1fr;gap:12px}
+  .mx-g{grid-template-columns:1fr 1fr;grid-template-rows:42svh 24svh 24svh;gap:8px;min-height:0;flex:none}
+  .t1{grid-column:1/3;grid-row:1}.t2{grid-column:1;grid-row:2}.t3{grid-column:2;grid-row:2/4}.t4{grid-column:1;grid-row:3}.t5{display:none}
+}
+@media (max-width:600px){
+  .hh .wa{display:none!important}
+  .mh-t h1{font-size:50px}
+  .mh-n{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+  .mh-n button{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mx-h h1{font-size:48px}
+  .hsw{top:auto;bottom:12px}
+  .mh-n{bottom:72px}.mh-t{bottom:150px}
+  .mx{padding-bottom:76px}
+  .occ{margin-bottom:84px}
+  .hsw button{padding:0 12px}
+}
+html.rm :is(.mh-t h1 .ln>span,.mx-h h1 .ln>span){transform:none!important;transition:none!important}
+html.rm :is(.tl,.mh-s,.mh-s img,.mh-s video,.tl-m img,.tl-m video,.stage video){transition:none!important;transform:none!important}
+html.rm .tl{clip-path:none}
 </style>
 <link rel="stylesheet" href="kit/nav.css">
 </head>
@@ -268,26 +361,26 @@ setTimeout(()=>{if(el.isConnected){done();el.remove()}},4500);
 const go=()=>{if(el.classList.contains('run'))return;el.classList.add('run');
 setTimeout(()=>{done();el.classList.add("up");setTimeout(()=>el.remove(),850)},1450)};
 Promise.race([document.fonts?document.fonts.ready:Promise.resolve(),new Promise(r=>setTimeout(r,400))]).then(go);})();</script>
-<section class="hero">
+<section class="hero hv" data-hero="1" aria-label="Hero 1">
   <div class="side">
-    <header><img src="brand/logo-dark.png" alt="Dakharie Scenes"><div class="hdr-r"><a class="wa" href="book.html">Book a shoot</a><button class="menu-btn">Menu</button></div></header>
+    <header class="hh"><a href="index.html" class="hh-lg"><img src="brand/logo-dark.png" alt="Dakharie Scenes, home"></a><div class="hdr-r"><a class="wa" href="book.html">Book a shoot</a><button class="menu-btn">Menu</button></div></header>
     <h1><span class="ln"><span>Memories</span></span><span class="ln"><span>transcend.</span></span></h1>
-    <ul class="occ" id="occ" aria-label="Choose an occasion">
-      <li><button aria-pressed="true">Weddings<small>from R13 850</small><i class="bar"></i></button></li>
-      <li><button aria-pressed="false">Graduations<small>from R1 500</small><i class="bar"></i></button></li>
-      <li><button aria-pressed="false">Matric balls<small>from R4 300</small><i class="bar"></i></button></li>
-      <li><button aria-pressed="false">Portraits<small>from R1 850</small><i class="bar"></i></button></li>
-      <li><button aria-pressed="false">Events<small>from R3 500</small><i class="bar"></i></button></li>
-    </ul>
+    <ul class="occ" id="occ" aria-label="What we shoot"><li><button aria-pressed="true">Weddings<small>from R13 850</small><i class="bar"></i></button></li><li><button aria-pressed="false">Corporate<small>from R15 000</small><i class="bar"></i></button></li><li><button aria-pressed="false">Lifestyle<small>from R1 500</small><i class="bar"></i></button></li><li class=x><button aria-pressed="false">Locations<small>R2 500</small><i class="bar"></i></button></li><li class=x><button aria-pressed="false">Private<small>R2 500</small><i class="bar"></i></button></li></ul>
   </div>
-  <div class="stage" id="stage">
-    <figure class="on"><img src="images/09-weddings-4-hours-1.jpg" style="object-position:50% 40%" alt="A bride in her wedding dress"><figcaption>Weddings, 4 hours of coverage</figcaption></figure>
-    <figure><img src="images/03-graduations-shoot-3.jpg" style="object-position:50% 25%" alt="Graduate in her cap and gown"><figcaption>One-hour graduation session</figcaption></figure>
-    <figure><img src="images/11-matric-ball-untimate-1.jpg" style="object-position:50% 30%" alt="Matric ball portrait in a beaded gown"><figcaption>Matric ball, make-up to the ball</figcaption></figure>
-    <figure><img src="images/05-high-end-retouching-editing-1.jpg" style="object-position:50% 25%" alt="Portrait in a patterned head wrap"><figcaption>Studio, location and house calls</figcaption></figure>
-    <figure><img src="images/06-social-event-coverage-informal-2.jpg" style="object-position:50% 30%" alt="Dancing in the crowd at a night event"><figcaption>Social events and functions</figcaption></figure>
-  </div>
+  <div class="stage" id="stage"><figure class=on><img class="on" src="images/09-weddings-4-hours-1.jpg" style="object-position:50% 40%" alt="A bride on her wedding day"><figcaption>Weddings</figcaption></figure><figure><img class="on" src="images/15-conferences-business-seminars-corporate-functions-1.jpg" alt="A speaker at a government conference"><figcaption>Conferences and corporate functions</figcaption></figure><figure><video class="on" muted loop playsinline preload="none" poster="reels/reel-04.jpg" data-src="reels/reel-04.webm" aria-hidden="true"></video><figcaption><span class=rec></span>Lifestyle shoots</figcaption></figure><figure><video class="on" muted loop playsinline preload="none" poster="reels/reel-05.jpg" data-src="reels/reel-05.webm" aria-hidden="true"></video><figcaption><span class=rec></span>Location shoots</figcaption></figure><figure><img class="on" src="images/02-location-10.jpg" style="object-position:50% 30%" alt="Portrait in a black dress against a white wall"><figcaption>Private sessions</figcaption></figure></div>
 </section>
+<section class="mh hv" data-hero="2" aria-label="Hero 2" hidden>
+  <header class="hh hh-l"><a href="index.html" class="hh-lg"><img src="brand/logo-dark.png" alt="Dakharie Scenes, home"></a><div class="hdr-r"><a class="wa" href="book.html">Book a shoot</a><button class="menu-btn">Menu</button></div></header>
+  <div class="mh-m" aria-hidden="true"><div class="mh-s on"><img class="on" src="images/09-weddings-4-hours-1.jpg" style="object-position:50% 30%" alt=""></div><div class="mh-s"><img class="on" src="images/15-conferences-business-seminars-corporate-functions-1.jpg" style="object-position:50% 35%" alt=""></div><div class="mh-s"><video class="on" muted loop playsinline preload="none" poster="reels/reel-03.jpg" data-src="reels/reel-03.webm" style="object-position:50% 60%" aria-hidden="true"></video></div><div class="mh-s"><video class="on" muted loop playsinline preload="none" poster="reels/reel-01.jpg" data-src="reels/reel-01.webm" style="object-position:50% 70%" aria-hidden="true"></video></div><div class="mh-s"><img class="on" src="images/02-location-10.jpg" style="object-position:50% 25%" alt=""></div></div>
+  <div class="mh-t"><h1><span class="ln"><span>Memories</span></span> <span class="ln"><span>transcend.</span></span></h1><p>Weddings, corporate and lifestyle photography and film in Johannesburg, with location and private shoots too. <span class="todo">To add: the client's own description</span></p></div>
+  <ol class="mh-n" aria-label="What we shoot"><li><button aria-pressed="true"><b></b>Weddings</button></li><li><button aria-pressed="false"><b></b>Corporate</button></li><li><button aria-pressed="false"><b></b>Lifestyle</button></li><li><button aria-pressed="false"><b></b>Locations</button></li><li><button aria-pressed="false"><b></b>Private</button></li></ol>
+</section>
+<section class="mx hv" data-hero="3" aria-label="Hero 3" hidden>
+  <header class="hh"><a href="index.html" class="hh-lg"><img src="brand/logo-dark.png" alt="Dakharie Scenes, home"></a><div class="hdr-r"><a class="wa" href="book.html">Book a shoot</a><button class="menu-btn">Menu</button></div></header>
+  <div class="mx-h"><h1><span class="ln"><span>Memories</span></span> <span class="ln"><span>transcend.</span></span></h1><p>Weddings, corporate and lifestyle photography and film in Johannesburg, with location and private shoots too. <span class="todo">To add: the client's own description</span></p></div>
+  <div class="mx-g"><a class="tl t1" href="services.html#love"><span class="tl-m" aria-hidden="true"><img class="on" src="images/09-weddings-4-hours-1.jpg" style="object-position:50% 35%" alt=""><video muted loop playsinline preload="none" poster="reels/reel-06.jpg" data-src="reels/reel-06.webm" aria-hidden="true"></video><img src="images/22-couple-01.jpg" alt="" loading="lazy"><img src="images/08-decor-1.jpg" alt="" loading="lazy"></span><span class="tl-c">Weddings<span class="rec" hidden></span></span></a><a class="tl t2" href="services.html#corp"><span class="tl-m" aria-hidden="true"><img class="on" src="images/15-conferences-business-seminars-corporate-functions-1.jpg" alt=""><img src="images/22-svc-corp-01.jpg" alt="" loading="lazy"><img src="images/14-powered-summits-end-year-functions-1.jpg" style="object-position:50% 30%" alt="" loading="lazy"><img src="images/19-architectural-photography-1.jpg" alt="" loading="lazy"></span><span class="tl-c">Corporate<span class="rec" hidden></span></span></a><a class="tl t3" href="services.html#grad"><span class="tl-m" aria-hidden="true"><img class="on" src="images/22-svc-grad-04.jpg" style="object-position:50% 25%" alt=""><video muted loop playsinline preload="none" poster="reels/reel-03.jpg" data-src="reels/reel-03.webm" aria-hidden="true"></video><img src="images/22-romance-06.jpg" alt="" loading="lazy"><video muted loop playsinline preload="none" poster="reels/reel-04.jpg" data-src="reels/reel-04.webm" aria-hidden="true"></video><img src="images/22-svc-night-04.jpg" alt="" loading="lazy"></span><span class="tl-c">Lifestyle<span class="rec" hidden></span></span></a><a class="tl t4" href="services.html#portrait"><span class="tl-m" aria-hidden="true"><img class="on" src="images/02-location-4.jpg" alt=""><video muted loop playsinline preload="none" poster="reels/reel-05.jpg" data-src="reels/reel-05.webm" aria-hidden="true"></video><img src="images/02-location-2.jpg" alt="" loading="lazy"><img src="images/02-location-7.jpg" alt="" loading="lazy"></span><span class="tl-c">Locations<span class="rec" hidden></span></span></a><a class="tl t5" href="services.html#portrait"><span class="tl-m" aria-hidden="true"><img class="on" src="images/02-location-10.jpg" style="object-position:50% 25%" alt=""><img src="images/04-studio-house-calls-6.jpg" style="object-position:50% 25%" alt="" loading="lazy"><img src="images/22-svc-portrait-08.jpg" style="object-position:50% 25%" alt="" loading="lazy"></span><span class="tl-c">Private<span class="rec" hidden></span></span></a></div>
+</section>
+<div class="hsw" role="group" aria-label="Choose a hero"><button aria-pressed="true" data-h="1">Hero 1</button><button aria-pressed="false" data-h="2">Hero 2</button><button aria-pressed="false" data-h="3">Hero 3</button></div>
 
 <section class="intro">
   <h2 class="rv">Johannesburg photography and film, edited by hand.</h2>
@@ -396,15 +489,15 @@ Promise.race([document.fonts?document.fonts.ready:Promise.resolve(),new Promise(
   const rm = document.documentElement.classList.contains('rm'), $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) { const b = document.createElement('button'); b.className = 'motion'; b.textContent = rm ? 'Turn on motion' : 'Turn off motion'; b.onclick = () => { localStorage.setItem('ds-motion', rm ? 'on' : 'off'); location.reload(); }; document.body.appendChild(b); }
   const lenis = !rm && window.Lenis ? new Lenis({ lerp: .09 }) : null; window.__lenis = lenis;
-  (window.__intro || Promise.resolve()).then(() => requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add('go'))));
+  (window.__intro || Promise.resolve()).then(() => { requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add('go'))); setTimeout(() => document.body.classList.add('go'), 160); });
 
   /* occasion list drives the curtain-wipe photo; progress bar under the active one */
-  const btns = $$('#occ button'), figs = $$('#stage figure'), DUR = 4500;
+  const btns = $$('#occ button'), figs = $$('#stage figure'), DUR = 5200;
   let cur = 0, t0 = performance.now(), paused = false;
   function show(i) {
     if (i === cur) return;
     figs.forEach(f => f.classList.remove('was')); figs[cur].classList.add('was'); figs[cur].classList.remove('on');
-    figs[i].classList.add('on'); cur = i; t0 = performance.now();
+    figs[i].classList.add('on'); cur = i; t0 = performance.now(); window.__heroMedia && window.__heroMedia();
     btns.forEach((b, n) => b.setAttribute('aria-pressed', n === i));
   }
   btns.forEach((b, i) => { b.addEventListener('click', () => show(i)); b.addEventListener('mouseenter', () => { show(i); paused = true; }); b.addEventListener('mouseleave', () => { paused = false; t0 = performance.now(); }); });
@@ -413,7 +506,7 @@ Promise.race([document.fonts?document.fonts.ready:Promise.resolve(),new Promise(
     if (lenis) lenis.raf(t);
     const p = paused ? 1 : Math.min(1, (t - t0) / DUR);
     bars.forEach((b, n) => b.style.transform = `scaleX(${n === cur ? p : 0})`);
-    if (!paused && p >= 1) show((cur + 1) % figs.length);
+    if (!paused && p >= 1 && document.documentElement.dataset.hero === '1' && !rm) show((cur + 1) % figs.length);
     if (!rm) { const r = $('#arches').getBoundingClientRect(), c = r.top + r.height / 2 - innerHeight / 2; arches.forEach(a => a.style.setProperty('--y', c * a.dataset.s + 'px')); }
     requestAnimationFrame(loop);
   }
@@ -457,6 +550,51 @@ Promise.race([document.fonts?document.fonts.ready:Promise.resolve(),new Promise(
   draw();
   /* questions */
   document.querySelector('.qa dl').innerHTML = FAQ.map(([q, a, todo]) => `<div><dt>${q}</dt><dd>${a} ${todo ? `<span class="todo">${todo}</span>` : ''}</dd></div>`).join('');
+})();
+</script>
+<script>
+/* Hero 1, 2 and 3: switcher, slides and clips */
+(() => {
+  const H = document.documentElement, rm = H.classList.contains('rm'), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const heroes = $$('.hv'), sw = $$('.hsw button');
+  /* play only the clips that are showing in the hero on screen; the rest stay paused and unloaded */
+  function media() {
+    $$('.hv video').forEach(v => {
+      const hero = v.closest('.hv'), n = hero.dataset.hero, shown = !hero.hidden && (n === '1' ? !!v.closest('figure.on') : n === '2' ? !!v.closest('.mh-s.on') : v.classList.contains('on'));
+      if (shown && !rm) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else if (v.src) v.pause();
+    });
+  }
+  window.__heroMedia = media;
+  function pick(n, scroll) {
+    n = String(n); if (!['1', '2', '3'].includes(n)) n = '1';
+    H.dataset.hero = n; heroes.forEach(h => h.hidden = h.dataset.hero !== n);
+    sw.forEach(b => b.setAttribute('aria-pressed', b.dataset.h === n));
+    try { localStorage.setItem('ds-hero', n); } catch (e) {}
+    const u = new URL(location.href); u.searchParams.set('hero', n); history.replaceState(null, '', u);
+    if (scroll) (window.__lenis ? window.__lenis.scrollTo(0, { immediate: true }) : scrollTo(0, 0));
+    if (window.ScrollTrigger) ScrollTrigger.refresh();
+    media();
+  }
+  sw.forEach(b => b.addEventListener('click', () => pick(b.dataset.h, true)));
+  pick(new URLSearchParams(location.search).get('hero') || localStorage.getItem('ds-hero') || '1');
+
+  /* Hero 2: full-width slides with a bar that fills, then moves on */
+  const s2 = $$('.mh-s'), d2 = $$('.mh-n button'), DUR = 5600; let i2 = 0, t2 = performance.now();
+  const go2 = i => { s2[i2].classList.remove('on'); d2[i2].setAttribute('aria-pressed', 'false'); d2[i2].style.setProperty('--p', 0); i2 = (i + s2.length) % s2.length; s2[i2].classList.add('on'); d2[i2].setAttribute('aria-pressed', 'true'); t2 = performance.now(); media(); };
+  d2.forEach((b, i) => b.addEventListener('click', () => go2(i)));
+  /* Hero 3: each tile steps through its own mix of photos and clips, out of step with the others */
+  const tiles = $$('.tl'), nx = tiles.map((t, i) => performance.now() + 2600 + i * 1300);
+  const step = t => { const m = $$('.tl-m > *', t), i = m.findIndex(x => x.classList.contains('on')), n = (i + 1) % m.length; m[i].classList.remove('on'); m[n].classList.add('on'); t.querySelector('.rec').hidden = m[n].tagName !== 'VIDEO'; media(); };
+  tiles.forEach(t => t.querySelector('.rec').hidden = t.querySelector('.tl-m .on').tagName !== 'VIDEO');
+  let hover = null; tiles.forEach(t => { t.onpointerenter = () => hover = t; t.onpointerleave = () => hover = null; });
+  function tick(now) {
+    const h = H.dataset.hero;
+    if (!rm && h === '2') { const p = Math.min(1, (now - t2) / DUR); d2[i2].style.setProperty('--p', p); if (p >= 1) go2(i2 + 1); }
+    if (!rm && h === '3') tiles.forEach((t, i) => { if (now >= nx[i]) { if (t !== hover) step(t); nx[i] = now + 4400 + i * 350; } });
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { t2 = performance.now(); } });
 })();
 </script>
 <script>addEventListener("scroll",()=>document.documentElement.classList.toggle("scrolled",scrollY>innerHeight*.6),{passive:true});</script>
