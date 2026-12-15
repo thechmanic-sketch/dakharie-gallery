@@ -277,8 +277,13 @@ html.has-cur :is(input,textarea,select){cursor:auto!important}
 .mh-m{position:absolute;inset:0}
 .mh-s{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease}
 .mh-s.on{opacity:1;z-index:1}
-.mh-s img,.mh-s video{width:100%;height:100%;object-fit:cover;transform:scale(1.14);transition:transform 9s linear}
-.mh-s.on img,.mh-s.on video{transform:scale(1)}
+.mh-s img{width:100%;height:100%;object-fit:cover;will-change:transform;transform:scale(1.12)}
+.mh-s.kb-in.on img,.mh-s.kb-in.was img{animation:kbIn 8.2s linear both}
+.mh-s.kb-out.on img,.mh-s.kb-out.was img{animation:kbOut 8.2s linear both}
+@keyframes kbIn{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.22) translate(var(--pan))}}
+@keyframes kbOut{from{transform:scale(1.24) translate(var(--pan))}to{transform:scale(1.03) translate(0,0)}}
+.mh-s.was{opacity:0;z-index:0}
+.mh-s.lt::after{content:"";position:absolute;inset:0;background:rgba(18,22,19,.24)}
 .mh::after{content:"";position:absolute;inset:0;background:rgba(18,22,19,.42);z-index:1}
 .mh-t{position:absolute;z-index:2;left:var(--pad);right:var(--pad);bottom:clamp(110px,15svh,150px)}
 .mh-t h1{font:300 clamp(56px,9.4vw,160px)/.9 var(--serif);letter-spacing:-.035em}
@@ -346,6 +351,7 @@ html.has-cur :is(input,textarea,select){cursor:auto!important}
   .hsw button{padding:0 12px}
 }
 html.rm :is(.mh-t h1 .ln>span,.mx-h h1 .ln>span){transform:none!important;transition:none!important}
+html.rm .mh-s img{animation:none!important}
 html.rm :is(.tl,.mh-s,.mh-s img,.mh-s video,.tl-m img,.tl-m video,.stage video){transition:none!important;transform:none!important}
 html.rm .tl{clip-path:none}
 </style>
@@ -371,7 +377,7 @@ Promise.race([document.fonts?document.fonts.ready:Promise.resolve(),new Promise(
 </section>
 <section class="mh hv" data-hero="2" aria-label="Hero 2" hidden>
   <header class="hh hh-l"><a href="index.html" class="hh-lg"><img src="brand/logo-dark.png" alt="Dakharie Scenes, home"></a><div class="hdr-r"><a class="wa" href="book.html">Book a shoot</a><button class="menu-btn">Menu</button></div></header>
-  <div class="mh-m" aria-hidden="true"><div class="mh-s on"><img class="on" src="images/09-weddings-4-hours-1.jpg" style="object-position:50% 30%" alt=""></div><div class="mh-s"><img class="on" src="images/15-conferences-business-seminars-corporate-functions-1.jpg" style="object-position:50% 35%" alt=""></div><div class="mh-s"><video class="on" muted loop playsinline preload="none" poster="reels/reel-03.jpg" data-src="reels/reel-03.webm" style="object-position:50% 60%" aria-hidden="true"></video></div><div class="mh-s"><video class="on" muted loop playsinline preload="none" poster="reels/reel-01.jpg" data-src="reels/reel-01.webm" style="object-position:50% 70%" aria-hidden="true"></video></div><div class="mh-s"><img class="on" src="images/02-location-10.jpg" style="object-position:50% 25%" alt=""></div></div>
+  <div class="mh-m" aria-hidden="true"><div class="mh-s kb-in on" data-a="0" style="--pan:-2%,-1.5%"><img src="images/09-weddings-4-hours-1.jpg" style="object-position:50% 30%" alt=""></div><div class="mh-s lt kb-out" data-a="0" style="--pan:2%,1%"><img src="images/22-svc-portrait-08.jpg" style="object-position:50% 22%" alt=""></div><div class="mh-s kb-in" data-a="1" style="--pan:2.5%,0%"><img src="images/15-conferences-business-seminars-corporate-functions-1.jpg" style="object-position:45% 35%" alt="" loading=lazy></div><div class="mh-s kb-out" data-a="1" style="--pan:-2%,1.5%"><img src="images/22-svc-corp-02.jpg" style="object-position:72% 40%" alt="" loading=lazy></div><div class="mh-s kb-in" data-a="2" style="--pan:-1.5%,2%"><img src="images/03-graduations-shoot-1.jpg" style="object-position:50% 30%" alt="" loading=lazy></div><div class="mh-s kb-out" data-a="2" style="--pan:2%,-1.5%"><img src="images/22-svc-event-03.jpg" style="object-position:40% 35%" alt="" loading=lazy></div><div class="mh-s kb-in" data-a="3" style="--pan:2%,1.5%"><img src="images/02-location-2.jpg" style="object-position:45% 45%" alt="" loading=lazy></div><div class="mh-s lt kb-out" data-a="3" style="--pan:-2.5%,-1%"><img src="images/19-architectural-photography-1.jpg" style="object-position:50% 55%" alt="" loading=lazy></div><div class="mh-s lt kb-in" data-a="4" style="--pan:-2%,1%"><img src="images/04-studio-house-calls-8.jpg" style="object-position:66% 45%" alt="" loading=lazy></div><div class="mh-s kb-out" data-a="4" style="--pan:1.5%,-2%"><img src="images/22-svc-newborn-01.jpg" style="object-position:50% 50%" alt="" loading=lazy></div></div>
   <div class="mh-t"><h1><span class="ln"><span>Memories</span></span> <span class="ln"><span>transcend.</span></span></h1><p>Weddings, corporate and lifestyle photography and film in Johannesburg, with location and private shoots too. <span class="todo">To add: the client's own description</span></p></div>
   <ol class="mh-n" aria-label="What we shoot"><li><button aria-pressed="true"><b></b>Weddings</button></li><li><button aria-pressed="false"><b></b>Corporate</button></li><li><button aria-pressed="false"><b></b>Lifestyle</button></li><li><button aria-pressed="false"><b></b>Locations</button></li><li><button aria-pressed="false"><b></b>Private</button></li></ol>
 </section>
@@ -568,6 +574,7 @@ Promise.race([document.fonts?document.fonts.ready:Promise.resolve(),new Promise(
   function pick(n, scroll) {
     n = String(n); if (!['1', '2', '3'].includes(n)) n = '1';
     H.dataset.hero = n; heroes.forEach(h => h.hidden = h.dataset.hero !== n);
+    if (n === '2') document.querySelectorAll('.mh-s img').forEach(i => i.loading = 'eager');
     sw.forEach(b => b.setAttribute('aria-pressed', b.dataset.h === n));
     try { localStorage.setItem('ds-hero', n); } catch (e) {}
     const u = new URL(location.href); u.searchParams.set('hero', n); history.replaceState(null, '', u);
@@ -579,9 +586,15 @@ Promise.race([document.fonts?document.fonts.ready:Promise.resolve(),new Promise(
   pick(new URLSearchParams(location.search).get('hero') || localStorage.getItem('ds-hero') || '1');
 
   /* Hero 2: full-width slides with a bar that fills, then moves on */
-  const s2 = $$('.mh-s'), d2 = $$('.mh-n button'), DUR = 5600; let i2 = 0, t2 = performance.now();
-  const go2 = i => { s2[i2].classList.remove('on'); d2[i2].setAttribute('aria-pressed', 'false'); d2[i2].style.setProperty('--p', 0); i2 = (i + s2.length) % s2.length; s2[i2].classList.add('on'); d2[i2].setAttribute('aria-pressed', 'true'); t2 = performance.now(); media(); };
-  d2.forEach((b, i) => b.addEventListener('click', () => go2(i)));
+  const s2 = $$('.mh-s'), d2 = $$('.mh-n button'), DUR = 4800; let i2 = 0, t2 = performance.now();
+  const area = i => +s2[i].dataset.a, first = a => s2.findIndex(x => +x.dataset.a === a);
+  const go2 = i => {
+    const prev = s2[i2]; s2.forEach(x => x.classList.remove('was')); prev.classList.remove('on'); prev.classList.add('was');
+    i2 = (i + s2.length) % s2.length; const nx = s2[i2]; nx.classList.remove('was'); void nx.offsetWidth; nx.classList.add('on');
+    d2.forEach((b, j) => { b.setAttribute('aria-pressed', j === area(i2)); if (j !== area(i2)) b.style.setProperty('--p', 0); });
+    t2 = performance.now();
+  };
+  d2.forEach((b, j) => b.addEventListener('click', () => go2(first(j))));
   /* Hero 3: each tile steps through its own mix of photos and clips, out of step with the others */
   const tiles = $$('.tl'), nx = tiles.map((t, i) => performance.now() + 2600 + i * 1300);
   const step = t => { const m = $$('.tl-m > *', t), i = m.findIndex(x => x.classList.contains('on')), n = (i + 1) % m.length; m[i].classList.remove('on'); m[n].classList.add('on'); t.querySelector('.rec').hidden = m[n].tagName !== 'VIDEO'; media(); };
@@ -589,7 +602,7 @@ Promise.race([document.fonts?document.fonts.ready:Promise.resolve(),new Promise(
   let hover = null; tiles.forEach(t => { t.onpointerenter = () => hover = t; t.onpointerleave = () => hover = null; });
   function tick(now) {
     const h = H.dataset.hero;
-    if (!rm && h === '2') { const p = Math.min(1, (now - t2) / DUR); d2[i2].style.setProperty('--p', p); if (p >= 1) go2(i2 + 1); }
+    if (!rm && h === '2') { const p = Math.min(1, (now - t2) / DUR), k = i2 - first(area(i2)); d2[area(i2)].style.setProperty('--p', (k + p) / 2); if (p >= 1) go2(i2 + 1); }
     if (!rm && h === '3') tiles.forEach((t, i) => { if (now >= nx[i]) { if (t !== hover) step(t); nx[i] = now + 4400 + i * 350; } });
     requestAnimationFrame(tick);
   }
